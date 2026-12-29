@@ -1,0 +1,11 @@
+{
+  "global": {
+    "ctrl-space x": "mod.open:confirm-close-pane",
+    "ctrl-space d": "workflow-tabs.diff",
+    "ctrl-space u": "workflow-tabs.files",
+    "ctrl-space i": "workflow-tabs.changes",
+    "ctrl-space o": "workflow-tabs.compass",
+    "ctrl-space p": "workflow-tabs.usage",
+    "ctrl-space ;": "workflow-tabs.curator"
+  }
+}
