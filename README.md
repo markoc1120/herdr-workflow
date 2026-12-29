@@ -15,7 +15,7 @@ Five mods for [Herdr App](https://herdr.dev). Take the ones you want.
 With [Curator](https://github.com/markoc1120/herdr-curator), add this repository and choose. Without it, copy the folders you want from `mods/` into `~/.config/herdr-app/mods/`, and the shortcuts you want from `keys.json` into yours.
 
 - `workflow-tabs` replaces the `sheet-tabs` block of your layout: set that block's `mod` to `workflow-tabs`. Its commands open Files, Changes, Git Diff, [Compass](https://github.com/markoc1120/herdr-compass), Usage and Curator, if you have them.
-- `usage-window` needs the `agent-usage` mod and its `usagebar` program.
+- `usage-window` needs the `agent-usage` mod, with its Linux program saved in that mod's folder as `usagebar-linux`. Curator's README shows how to download it.
 - `git-diff` and `file-editor` replace the Power Tools mods with the same names. Git Panel opens mods by those names.
 - `file-editor` needs `herdr-nvim`, and opens files on this computer only.
 
